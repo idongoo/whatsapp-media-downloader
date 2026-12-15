@@ -1,0 +1,13 @@
+.env
+auth_info/
+instagram-cookies.txt
+node_modules/
+__pycache__/
+*.pyc
+*.bak
+*.backup
+*.backup*
+*.bak-*
+*.before-*
+allowed.json
+index.js

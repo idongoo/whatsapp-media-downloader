@@ -1,0 +1,25 @@
+{
+  "name": "wa-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Media Downloader Bot",
+  "main": "index.github.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.github.js",
+    "check": "node --check index.github.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.1",
+    "dotenv": "^18.0.10",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "teleproto": "^1.237.0",
+    "wa-sound-sticker": "^1.0.1"
+  },
+  "allowScripts": {
+    "@whiskeysockets/baileys@7.2.1": true,
+    "protobufjs@7.6.6": true
+  }
+}
